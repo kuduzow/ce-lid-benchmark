@@ -1,0 +1,28 @@
+.DS_Store
+__pycache__/
+.venv/
+*.pyc
+
+# Закрытая выборка и веса моделей
+/data/
+/weights/
+*.jsonl
+*.bin
+*.ftz
+*.sha256
+
+# Внутренние инструменты и инструкции
+*.py
+/tests/
+/requirements-benchmark.txt
+/INTERNAL.md
+
+# Публикуем только сводные таблицы v1
+/results/*
+!/results/v1/
+/results/v1/*
+!/results/v1/ranking.csv
+!/results/v1/paired.csv
+!/results/v1/slices.csv
+!/results/v1/experiments.csv
+!/results/v1/thresholds.csv

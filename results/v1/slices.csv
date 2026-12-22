@@ -1,0 +1,865 @@
+model,variant,group,n,predicted_che,rate
+GlotLID v4,raw,caucasian,35851,30,0.00083680
+GlotLID v4,raw,chechen_confirmed,30608,29020,0.94811814
+GlotLID v4,raw,chechen_latin,1187,0,0.00000000
+GlotLID v4,raw,garbage,1001,0,0.00000000
+GlotLID v4,raw,ingush,10854,756,0.06965174
+GlotLID v4,raw,multilingual,5000,0,0.00000000
+GlotLID v4,raw,noisy_negatives,1300,0,0.00000000
+GlotLID v4,raw,russian,10000,0,0.00000000
+GlotLID v4,raw,russian_with_chechen,1405,27,0.01921708
+GlotLID v4,raw,chechen_confirmed/educational,7049,6656,0.94424741
+GlotLID v4,raw,chechen_confirmed/literature,12499,12280,0.98247860
+GlotLID v4,raw,chechen_confirmed/news,4464,4452,0.99731183
+GlotLID v4,raw,chechen_confirmed/religious,2499,2489,0.99599840
+GlotLID v4,raw,chechen_confirmed/social_media,4097,3143,0.76714669
+GlotLID v4,raw,chechen_confirmed/3-5,6239,5191,0.83202436
+GlotLID v4,raw,chechen_confirmed/social_media/3-5,2109,1408,0.66761498
+GlotLID v4,raw,chechen_confirmed/literature/3-5,2349,2194,0.93401447
+GlotLID v4,raw,chechen_confirmed/6-10,7812,7487,0.95839734
+GlotLID v4,raw,chechen_confirmed/social_media/6-10,1151,955,0.82971329
+GlotLID v4,raw,chechen_confirmed/literature/6-10,3977,3919,0.98541614
+GlotLID v4,raw,chechen_confirmed/11-20,7782,7668,0.98535081
+GlotLID v4,raw,chechen_confirmed/social_media/11-20,559,529,0.94633274
+GlotLID v4,raw,chechen_confirmed/literature/11-20,3307,3303,0.99879044
+GlotLID v4,raw,chechen_confirmed/21+,8740,8649,0.98958810
+GlotLID v4,raw,chechen_confirmed/social_media/21+,243,226,0.93004115
+GlotLID v4,raw,chechen_confirmed/literature/21+,2866,2864,0.99930216
+GlotLID v4,raw,chechen_confirmed/with_pal,20793,20049,0.96421873
+GlotLID v4,raw,ingush/educational,208,0,0.00000000
+GlotLID v4,raw,ingush/literature,3969,182,0.04585538
+GlotLID v4,raw,ingush/news,2495,1,0.00040080
+GlotLID v4,raw,ingush/religious,752,47,0.06250000
+GlotLID v4,raw,ingush/social_media,3430,526,0.15335277
+GlotLID v4,raw,ingush/3-5,2891,459,0.15876859
+GlotLID v4,raw,ingush/social_media/3-5,1617,359,0.22201608
+GlotLID v4,raw,ingush/literature/3-5,803,80,0.09962640
+GlotLID v4,raw,ingush/6-10,3409,234,0.06864183
+GlotLID v4,raw,ingush/social_media/6-10,1052,131,0.12452471
+GlotLID v4,raw,ingush/literature/6-10,1247,80,0.06415397
+GlotLID v4,raw,ingush/11-20,2762,43,0.01556843
+GlotLID v4,raw,ingush/social_media/11-20,315,16,0.05079365
+GlotLID v4,raw,ingush/literature/11-20,1271,22,0.01730921
+GlotLID v4,raw,ingush/21+,1697,2,0.00117855
+GlotLID v4,raw,ingush/social_media/21+,351,2,0.00569801
+GlotLID v4,raw,ingush/literature/21+,648,0,0.00000000
+GlotLID v4,raw,ingush/with_pal,7599,302,0.03974207
+GlotLID v4,raw,ce/no_pal_no_digraph,1773,1275,0.71912014
+GlotLID v4,raw,ce/natural_caps,359,1,0.00278552
+GlotLID v4,raw,ce/ocr,9607,9432,0.98178412
+GlotLID v4,lower_cyr,caucasian,35851,16,0.00044629
+GlotLID v4,lower_cyr,chechen_confirmed,30608,29469,0.96278751
+GlotLID v4,lower_cyr,chechen_latin,1187,0,0.00000000
+GlotLID v4,lower_cyr,garbage,1001,0,0.00000000
+GlotLID v4,lower_cyr,ingush,10854,716,0.06596646
+GlotLID v4,lower_cyr,multilingual,5000,0,0.00000000
+GlotLID v4,lower_cyr,noisy_negatives,1300,0,0.00000000
+GlotLID v4,lower_cyr,russian,10000,0,0.00000000
+GlotLID v4,lower_cyr,russian_with_chechen,1405,26,0.01850534
+GlotLID v4,lower_cyr,chechen_confirmed/educational,7049,6944,0.98510427
+GlotLID v4,lower_cyr,chechen_confirmed/literature,12499,12304,0.98439875
+GlotLID v4,lower_cyr,chechen_confirmed/news,4464,4457,0.99843190
+GlotLID v4,lower_cyr,chechen_confirmed/religious,2499,2486,0.99479792
+GlotLID v4,lower_cyr,chechen_confirmed/social_media,4097,3278,0.80009763
+GlotLID v4,lower_cyr,chechen_confirmed/3-5,6239,5374,0.86135599
+GlotLID v4,lower_cyr,chechen_confirmed/social_media/3-5,2109,1480,0.70175439
+GlotLID v4,lower_cyr,chechen_confirmed/literature/3-5,2349,2210,0.94082588
+GlotLID v4,lower_cyr,chechen_confirmed/6-10,7812,7595,0.97222222
+GlotLID v4,lower_cyr,chechen_confirmed/social_media/6-10,1151,996,0.86533449
+GlotLID v4,lower_cyr,chechen_confirmed/literature/6-10,3977,3928,0.98767916
+GlotLID v4,lower_cyr,chechen_confirmed/11-20,7782,7753,0.99627345
+GlotLID v4,lower_cyr,chechen_confirmed/social_media/11-20,559,544,0.97316637
+GlotLID v4,lower_cyr,chechen_confirmed/literature/11-20,3307,3302,0.99848806
+GlotLID v4,lower_cyr,chechen_confirmed/21+,8740,8723,0.99805492
+GlotLID v4,lower_cyr,chechen_confirmed/social_media/21+,243,234,0.96296296
+GlotLID v4,lower_cyr,chechen_confirmed/literature/21+,2866,2864,0.99930216
+GlotLID v4,lower_cyr,chechen_confirmed/with_pal,20793,20329,0.97768480
+GlotLID v4,lower_cyr,ingush/educational,208,0,0.00000000
+GlotLID v4,lower_cyr,ingush/literature,3969,170,0.04283195
+GlotLID v4,lower_cyr,ingush/news,2495,2,0.00080160
+GlotLID v4,lower_cyr,ingush/religious,752,41,0.05452128
+GlotLID v4,lower_cyr,ingush/social_media,3430,503,0.14664723
+GlotLID v4,lower_cyr,ingush/3-5,2891,439,0.15185057
+GlotLID v4,lower_cyr,ingush/social_media/3-5,1617,340,0.21026592
+GlotLID v4,lower_cyr,ingush/literature/3-5,803,80,0.09962640
+GlotLID v4,lower_cyr,ingush/6-10,3409,222,0.06512174
+GlotLID v4,lower_cyr,ingush/social_media/6-10,1052,132,0.12547529
+GlotLID v4,lower_cyr,ingush/literature/6-10,1247,70,0.05613472
+GlotLID v4,lower_cyr,ingush/11-20,2762,36,0.01303403
+GlotLID v4,lower_cyr,ingush/social_media/11-20,315,13,0.04126984
+GlotLID v4,lower_cyr,ingush/literature/11-20,1271,19,0.01494886
+GlotLID v4,lower_cyr,ingush/21+,1697,2,0.00117855
+GlotLID v4,lower_cyr,ingush/social_media/21+,351,1,0.00284900
+GlotLID v4,lower_cyr,ingush/literature/21+,648,1,0.00154321
+GlotLID v4,lower_cyr,ingush/with_pal,7599,271,0.03566259
+GlotLID v4,lower_cyr,ce/no_pal_no_digraph,1773,1335,0.75296108
+GlotLID v4,lower_cyr,ce/natural_caps,359,352,0.98050139
+GlotLID v4,lower_cyr,ce/ocr,9607,9443,0.98292911
+GlotLID v4,lower_pal,caucasian,35851,18,0.00050208
+GlotLID v4,lower_pal,chechen_confirmed,30608,29612,0.96745949
+GlotLID v4,lower_pal,chechen_latin,1187,0,0.00000000
+GlotLID v4,lower_pal,garbage,1001,0,0.00000000
+GlotLID v4,lower_pal,ingush,10854,677,0.06237332
+GlotLID v4,lower_pal,multilingual,5000,0,0.00000000
+GlotLID v4,lower_pal,noisy_negatives,1300,0,0.00000000
+GlotLID v4,lower_pal,russian,10000,0,0.00000000
+GlotLID v4,lower_pal,russian_with_chechen,1405,26,0.01850534
+GlotLID v4,lower_pal,chechen_confirmed/educational,7049,6960,0.98737410
+GlotLID v4,lower_pal,chechen_confirmed/literature,12499,12369,0.98959917
+GlotLID v4,lower_pal,chechen_confirmed/news,4464,4458,0.99865591
+GlotLID v4,lower_pal,chechen_confirmed/religious,2499,2490,0.99639856
+GlotLID v4,lower_pal,chechen_confirmed/social_media,4097,3335,0.81401025
+GlotLID v4,lower_pal,chechen_confirmed/3-5,6239,5477,0.87786504
+GlotLID v4,lower_pal,chechen_confirmed/social_media/3-5,2109,1514,0.71787577
+GlotLID v4,lower_pal,chechen_confirmed/literature/3-5,2349,2258,0.96126011
+GlotLID v4,lower_pal,chechen_confirmed/6-10,7812,7627,0.97631848
+GlotLID v4,lower_pal,chechen_confirmed/social_media/6-10,1151,1014,0.88097307
+GlotLID v4,lower_pal,chechen_confirmed/literature/6-10,3977,3944,0.99170229
+GlotLID v4,lower_pal,chechen_confirmed/11-20,7782,7757,0.99678746
+GlotLID v4,lower_pal,chechen_confirmed/social_media/11-20,559,546,0.97674419
+GlotLID v4,lower_pal,chechen_confirmed/literature/11-20,3307,3303,0.99879044
+GlotLID v4,lower_pal,chechen_confirmed/21+,8740,8727,0.99851259
+GlotLID v4,lower_pal,chechen_confirmed/social_media/21+,243,237,0.97530864
+GlotLID v4,lower_pal,chechen_confirmed/literature/21+,2866,2864,0.99930216
+GlotLID v4,lower_pal,chechen_confirmed/with_pal,20793,20472,0.98456211
+GlotLID v4,lower_pal,ingush/educational,208,0,0.00000000
+GlotLID v4,lower_pal,ingush/literature,3969,169,0.04257999
+GlotLID v4,lower_pal,ingush/news,2495,2,0.00080160
+GlotLID v4,lower_pal,ingush/religious,752,41,0.05452128
+GlotLID v4,lower_pal,ingush/social_media,3430,465,0.13556851
+GlotLID v4,lower_pal,ingush/3-5,2891,421,0.14562435
+GlotLID v4,lower_pal,ingush/social_media/3-5,1617,323,0.19975263
+GlotLID v4,lower_pal,ingush/literature/3-5,803,79,0.09838107
+GlotLID v4,lower_pal,ingush/6-10,3409,205,0.06013494
+GlotLID v4,lower_pal,ingush/social_media/6-10,1052,115,0.10931559
+GlotLID v4,lower_pal,ingush/literature/6-10,1247,70,0.05613472
+GlotLID v4,lower_pal,ingush/11-20,2762,34,0.01230992
+GlotLID v4,lower_pal,ingush/social_media/11-20,315,11,0.03492063
+GlotLID v4,lower_pal,ingush/literature/11-20,1271,19,0.01494886
+GlotLID v4,lower_pal,ingush/21+,1697,2,0.00117855
+GlotLID v4,lower_pal,ingush/social_media/21+,351,1,0.00284900
+GlotLID v4,lower_pal,ingush/literature/21+,648,1,0.00154321
+GlotLID v4,lower_pal,ingush/with_pal,7599,232,0.03053033
+GlotLID v4,lower_pal,ce/no_pal_no_digraph,1773,1335,0.75296108
+GlotLID v4,lower_pal,ce/natural_caps,359,352,0.98050139
+GlotLID v4,lower_pal,ce/ocr,9607,9495,0.98834183
+GlotLID v3,raw,caucasian,35851,338,0.00942791
+GlotLID v3,raw,chechen_confirmed,30608,28159,0.91998824
+GlotLID v3,raw,chechen_latin,1187,0,0.00000000
+GlotLID v3,raw,garbage,1001,0,0.00000000
+GlotLID v3,raw,ingush,10854,2115,0.19485904
+GlotLID v3,raw,multilingual,5000,0,0.00000000
+GlotLID v3,raw,noisy_negatives,1300,0,0.00000000
+GlotLID v3,raw,russian,10000,0,0.00000000
+GlotLID v3,raw,russian_with_chechen,1405,35,0.02491103
+GlotLID v3,raw,chechen_confirmed/educational,7049,6536,0.92722372
+GlotLID v3,raw,chechen_confirmed/literature,12499,11951,0.95615649
+GlotLID v3,raw,chechen_confirmed/news,4464,4453,0.99753584
+GlotLID v3,raw,chechen_confirmed/religious,2499,2446,0.97879152
+GlotLID v3,raw,chechen_confirmed/social_media,4097,2773,0.67683671
+GlotLID v3,raw,chechen_confirmed/3-5,6239,4563,0.73136721
+GlotLID v3,raw,chechen_confirmed/social_media/3-5,2109,1166,0.55286866
+GlotLID v3,raw,chechen_confirmed/literature/3-5,2349,1948,0.82928906
+GlotLID v3,raw,chechen_confirmed/6-10,7812,7346,0.94034818
+GlotLID v3,raw,chechen_confirmed/social_media/6-10,1151,896,0.77845352
+GlotLID v3,raw,chechen_confirmed/literature/6-10,3977,3859,0.97032939
+GlotLID v3,raw,chechen_confirmed/11-20,7782,7617,0.97879722
+GlotLID v3,raw,chechen_confirmed/social_media/11-20,559,494,0.88372093
+GlotLID v3,raw,chechen_confirmed/literature/11-20,3307,3288,0.99425461
+GlotLID v3,raw,chechen_confirmed/21+,8740,8618,0.98604119
+GlotLID v3,raw,chechen_confirmed/social_media/21+,243,202,0.83127572
+GlotLID v3,raw,chechen_confirmed/literature/21+,2866,2856,0.99651082
+GlotLID v3,raw,chechen_confirmed/with_pal,20793,19859,0.95508104
+GlotLID v3,raw,ingush/educational,208,16,0.07692308
+GlotLID v3,raw,ingush/literature,3969,1024,0.25799950
+GlotLID v3,raw,ingush/news,2495,163,0.06533066
+GlotLID v3,raw,ingush/religious,752,200,0.26595745
+GlotLID v3,raw,ingush/social_media,3430,712,0.20758017
+GlotLID v3,raw,ingush/3-5,2891,901,0.31165687
+GlotLID v3,raw,ingush/social_media/3-5,1617,380,0.23500309
+GlotLID v3,raw,ingush/literature/3-5,803,372,0.46326276
+GlotLID v3,raw,ingush/6-10,3409,935,0.27427398
+GlotLID v3,raw,ingush/social_media/6-10,1052,274,0.26045627
+GlotLID v3,raw,ingush/literature/6-10,1247,490,0.39294306
+GlotLID v3,raw,ingush/11-20,2762,254,0.09196235
+GlotLID v3,raw,ingush/social_media/11-20,315,43,0.13650794
+GlotLID v3,raw,ingush/literature/11-20,1271,157,0.12352478
+GlotLID v3,raw,ingush/21+,1697,17,0.01001768
+GlotLID v3,raw,ingush/social_media/21+,351,7,0.01994302
+GlotLID v3,raw,ingush/literature/21+,648,5,0.00771605
+GlotLID v3,raw,ingush/with_pal,7599,1187,0.15620476
+GlotLID v3,raw,ce/no_pal_no_digraph,1773,781,0.44049633
+GlotLID v3,raw,ce/natural_caps,359,0,0.00000000
+GlotLID v3,raw,ce/ocr,9607,9222,0.95992505
+GlotLID v3,lower_cyr,caucasian,35851,249,0.00694541
+GlotLID v3,lower_cyr,chechen_confirmed,30608,28417,0.92841741
+GlotLID v3,lower_cyr,chechen_latin,1187,0,0.00000000
+GlotLID v3,lower_cyr,garbage,1001,0,0.00000000
+GlotLID v3,lower_cyr,ingush,10854,2000,0.18426387
+GlotLID v3,lower_cyr,multilingual,5000,0,0.00000000
+GlotLID v3,lower_cyr,noisy_negatives,1300,0,0.00000000
+GlotLID v3,lower_cyr,russian,10000,0,0.00000000
+GlotLID v3,lower_cyr,russian_with_chechen,1405,36,0.02562278
+GlotLID v3,lower_cyr,chechen_confirmed/educational,7049,6809,0.96595262
+GlotLID v3,lower_cyr,chechen_confirmed/literature,12499,11910,0.95287623
+GlotLID v3,lower_cyr,chechen_confirmed/news,4464,4452,0.99731183
+GlotLID v3,lower_cyr,chechen_confirmed/religious,2499,2447,0.97919168
+GlotLID v3,lower_cyr,chechen_confirmed/social_media,4097,2799,0.68318282
+GlotLID v3,lower_cyr,chechen_confirmed/3-5,6239,4631,0.74226639
+GlotLID v3,lower_cyr,chechen_confirmed/social_media/3-5,2109,1154,0.54717876
+GlotLID v3,lower_cyr,chechen_confirmed/literature/3-5,2349,1923,0.81864623
+GlotLID v3,lower_cyr,chechen_confirmed/6-10,7812,7398,0.94700461
+GlotLID v3,lower_cyr,chechen_confirmed/social_media/6-10,1151,915,0.79496090
+GlotLID v3,lower_cyr,chechen_confirmed/literature/6-10,3977,3849,0.96781494
+GlotLID v3,lower_cyr,chechen_confirmed/11-20,7782,7683,0.98727833
+GlotLID v3,lower_cyr,chechen_confirmed/social_media/11-20,559,499,0.89266547
+GlotLID v3,lower_cyr,chechen_confirmed/literature/11-20,3307,3286,0.99364983
+GlotLID v3,lower_cyr,chechen_confirmed/21+,8740,8692,0.99450801
+GlotLID v3,lower_cyr,chechen_confirmed/social_media/21+,243,218,0.89711934
+GlotLID v3,lower_cyr,chechen_confirmed/literature/21+,2866,2852,0.99511514
+GlotLID v3,lower_cyr,chechen_confirmed/with_pal,20793,20061,0.96479584
+GlotLID v3,lower_cyr,ingush/educational,208,18,0.08653846
+GlotLID v3,lower_cyr,ingush/literature,3969,973,0.24514991
+GlotLID v3,lower_cyr,ingush/news,2495,161,0.06452906
+GlotLID v3,lower_cyr,ingush/religious,752,181,0.24069149
+GlotLID v3,lower_cyr,ingush/social_media,3430,667,0.19446064
+GlotLID v3,lower_cyr,ingush/3-5,2891,858,0.29678312
+GlotLID v3,lower_cyr,ingush/social_media/3-5,1617,357,0.22077922
+GlotLID v3,lower_cyr,ingush/literature/3-5,803,350,0.43586550
+GlotLID v3,lower_cyr,ingush/6-10,3409,878,0.25755353
+GlotLID v3,lower_cyr,ingush/social_media/6-10,1052,255,0.24239544
+GlotLID v3,lower_cyr,ingush/literature/6-10,1247,467,0.37449880
+GlotLID v3,lower_cyr,ingush/11-20,2762,238,0.08616944
+GlotLID v3,lower_cyr,ingush/social_media/11-20,315,39,0.12380952
+GlotLID v3,lower_cyr,ingush/literature/11-20,1271,151,0.11880409
+GlotLID v3,lower_cyr,ingush/21+,1697,17,0.01001768
+GlotLID v3,lower_cyr,ingush/social_media/21+,351,7,0.01994302
+GlotLID v3,lower_cyr,ingush/literature/21+,648,5,0.00771605
+GlotLID v3,lower_cyr,ingush/with_pal,7599,1108,0.14580866
+GlotLID v3,lower_cyr,ce/no_pal_no_digraph,1773,798,0.45008460
+GlotLID v3,lower_cyr,ce/natural_caps,359,323,0.89972145
+GlotLID v3,lower_cyr,ce/ocr,9607,9183,0.95586551
+GlotLID v3,lower_pal,caucasian,35851,463,0.01291456
+GlotLID v3,lower_pal,chechen_confirmed,30608,28780,0.94027705
+GlotLID v3,lower_pal,chechen_latin,1187,0,0.00000000
+GlotLID v3,lower_pal,garbage,1001,0,0.00000000
+GlotLID v3,lower_pal,ingush,10854,2040,0.18794914
+GlotLID v3,lower_pal,multilingual,5000,0,0.00000000
+GlotLID v3,lower_pal,noisy_negatives,1300,0,0.00000000
+GlotLID v3,lower_pal,russian,10000,0,0.00000000
+GlotLID v3,lower_pal,russian_with_chechen,1405,34,0.02419929
+GlotLID v3,lower_pal,chechen_confirmed/educational,7049,6870,0.97460633
+GlotLID v3,lower_pal,chechen_confirmed/literature,12499,12073,0.96591727
+GlotLID v3,lower_pal,chechen_confirmed/news,4464,4457,0.99843190
+GlotLID v3,lower_pal,chechen_confirmed/religious,2499,2461,0.98479392
+GlotLID v3,lower_pal,chechen_confirmed/social_media,4097,2919,0.71247254
+GlotLID v3,lower_pal,chechen_confirmed/3-5,6239,4882,0.78249720
+GlotLID v3,lower_pal,chechen_confirmed/social_media/3-5,2109,1223,0.57989569
+GlotLID v3,lower_pal,chechen_confirmed/literature/3-5,2349,2042,0.86930609
+GlotLID v3,lower_pal,chechen_confirmed/6-10,7812,7483,0.95788530
+GlotLID v3,lower_pal,chechen_confirmed/social_media/6-10,1151,945,0.82102520
+GlotLID v3,lower_pal,chechen_confirmed/literature/6-10,3977,3889,0.97787277
+GlotLID v3,lower_pal,chechen_confirmed/11-20,7782,7702,0.98971987
+GlotLID v3,lower_pal,chechen_confirmed/social_media/11-20,559,513,0.91771020
+GlotLID v3,lower_pal,chechen_confirmed/literature/11-20,3307,3289,0.99455700
+GlotLID v3,lower_pal,chechen_confirmed/21+,8740,8697,0.99508009
+GlotLID v3,lower_pal,chechen_confirmed/social_media/21+,243,222,0.91358025
+GlotLID v3,lower_pal,chechen_confirmed/literature/21+,2866,2853,0.99546406
+GlotLID v3,lower_pal,chechen_confirmed/with_pal,20793,20424,0.98225364
+GlotLID v3,lower_pal,ingush/educational,208,17,0.08173077
+GlotLID v3,lower_pal,ingush/literature,3969,972,0.24489796
+GlotLID v3,lower_pal,ingush/news,2495,161,0.06452906
+GlotLID v3,lower_pal,ingush/religious,752,181,0.24069149
+GlotLID v3,lower_pal,ingush/social_media,3430,709,0.20670554
+GlotLID v3,lower_pal,ingush/3-5,2891,909,0.31442407
+GlotLID v3,lower_pal,ingush/social_media/3-5,1617,408,0.25231911
+GlotLID v3,lower_pal,ingush/literature/3-5,803,350,0.43586550
+GlotLID v3,lower_pal,ingush/6-10,3409,868,0.25462012
+GlotLID v3,lower_pal,ingush/social_media/6-10,1052,246,0.23384030
+GlotLID v3,lower_pal,ingush/literature/6-10,1247,467,0.37449880
+GlotLID v3,lower_pal,ingush/11-20,2762,234,0.08472122
+GlotLID v3,lower_pal,ingush/social_media/11-20,315,36,0.11428571
+GlotLID v3,lower_pal,ingush/literature/11-20,1271,150,0.11801731
+GlotLID v3,lower_pal,ingush/21+,1697,15,0.00883913
+GlotLID v3,lower_pal,ingush/social_media/21+,351,5,0.01424501
+GlotLID v3,lower_pal,ingush/literature/21+,648,5,0.00771605
+GlotLID v3,lower_pal,ingush/with_pal,7599,1148,0.15107251
+GlotLID v3,lower_pal,ce/no_pal_no_digraph,1773,798,0.45008460
+GlotLID v3,lower_pal,ce/natural_caps,359,329,0.91643454
+GlotLID v3,lower_pal,ce/ocr,9607,9312,0.96929322
+GlotLID v4 small,raw,caucasian,35851,54,0.00150623
+GlotLID v4 small,raw,chechen_confirmed,30608,26773,0.87470596
+GlotLID v4 small,raw,chechen_latin,1187,0,0.00000000
+GlotLID v4 small,raw,garbage,1001,0,0.00000000
+GlotLID v4 small,raw,ingush,10854,934,0.08605123
+GlotLID v4 small,raw,multilingual,5000,0,0.00000000
+GlotLID v4 small,raw,noisy_negatives,1300,0,0.00000000
+GlotLID v4 small,raw,russian,10000,0,0.00000000
+GlotLID v4 small,raw,russian_with_chechen,1405,14,0.00996441
+GlotLID v4 small,raw,chechen_confirmed/educational,7049,6210,0.88097602
+GlotLID v4 small,raw,chechen_confirmed/literature,12499,11111,0.88895112
+GlotLID v4 small,raw,chechen_confirmed/news,4464,4435,0.99350358
+GlotLID v4 small,raw,chechen_confirmed/religious,2499,2384,0.95398159
+GlotLID v4 small,raw,chechen_confirmed/social_media,4097,2633,0.64266536
+GlotLID v4 small,raw,chechen_confirmed/3-5,6239,4008,0.64241064
+GlotLID v4 small,raw,chechen_confirmed/social_media/3-5,2109,1115,0.52868658
+GlotLID v4 small,raw,chechen_confirmed/literature/3-5,2349,1631,0.69433802
+GlotLID v4 small,raw,chechen_confirmed/6-10,7812,6743,0.86315924
+GlotLID v4 small,raw,chechen_confirmed/social_media/6-10,1151,853,0.74109470
+GlotLID v4 small,raw,chechen_confirmed/literature/6-10,3977,3452,0.86799095
+GlotLID v4 small,raw,chechen_confirmed/11-20,7782,7405,0.95155487
+GlotLID v4 small,raw,chechen_confirmed/social_media/11-20,559,441,0.78890877
+GlotLID v4 small,raw,chechen_confirmed/literature/11-20,3307,3189,0.96431811
+GlotLID v4 small,raw,chechen_confirmed/21+,8740,8600,0.98398169
+GlotLID v4 small,raw,chechen_confirmed/social_media/21+,243,207,0.85185185
+GlotLID v4 small,raw,chechen_confirmed/literature/21+,2866,2839,0.99057920
+GlotLID v4 small,raw,chechen_confirmed/with_pal,20793,18816,0.90491992
+GlotLID v4 small,raw,ingush/educational,208,1,0.00480769
+GlotLID v4 small,raw,ingush/literature,3969,355,0.08944318
+GlotLID v4 small,raw,ingush/news,2495,16,0.00641283
+GlotLID v4 small,raw,ingush/religious,752,79,0.10505319
+GlotLID v4 small,raw,ingush/social_media,3430,483,0.14081633
+GlotLID v4 small,raw,ingush/3-5,2891,432,0.14942926
+GlotLID v4 small,raw,ingush/social_media/3-5,1617,284,0.17563389
+GlotLID v4 small,raw,ingush/literature/3-5,803,117,0.14570361
+GlotLID v4 small,raw,ingush/6-10,3409,350,0.10266940
+GlotLID v4 small,raw,ingush/social_media/6-10,1052,158,0.15019011
+GlotLID v4 small,raw,ingush/literature/6-10,1247,155,0.12429832
+GlotLID v4 small,raw,ingush/11-20,2762,123,0.04453295
+GlotLID v4 small,raw,ingush/social_media/11-20,315,28,0.08888889
+GlotLID v4 small,raw,ingush/literature/11-20,1271,72,0.05664831
+GlotLID v4 small,raw,ingush/21+,1697,23,0.01355333
+GlotLID v4 small,raw,ingush/social_media/21+,351,7,0.01994302
+GlotLID v4 small,raw,ingush/literature/21+,648,11,0.01697531
+GlotLID v4 small,raw,ingush/with_pal,7599,408,0.05369128
+GlotLID v4 small,raw,ce/no_pal_no_digraph,1773,752,0.42413988
+GlotLID v4 small,raw,ce/natural_caps,359,2,0.00557103
+GlotLID v4 small,raw,ce/ocr,9607,8547,0.88966379
+GlotLID v4 small,lower_cyr,caucasian,35851,37,0.00103205
+GlotLID v4 small,lower_cyr,chechen_confirmed,30608,27301,0.89195635
+GlotLID v4 small,lower_cyr,chechen_latin,1187,0,0.00000000
+GlotLID v4 small,lower_cyr,garbage,1001,0,0.00000000
+GlotLID v4 small,lower_cyr,ingush,10854,893,0.08227382
+GlotLID v4 small,lower_cyr,multilingual,5000,0,0.00000000
+GlotLID v4 small,lower_cyr,noisy_negatives,1300,0,0.00000000
+GlotLID v4 small,lower_cyr,russian,10000,0,0.00000000
+GlotLID v4 small,lower_cyr,russian_with_chechen,1405,15,0.01067616
+GlotLID v4 small,lower_cyr,chechen_confirmed/educational,7049,6502,0.92240034
+GlotLID v4 small,lower_cyr,chechen_confirmed/literature,12499,11264,0.90119210
+GlotLID v4 small,lower_cyr,chechen_confirmed/news,4464,4446,0.99596774
+GlotLID v4 small,lower_cyr,chechen_confirmed/religious,2499,2379,0.95198079
+GlotLID v4 small,lower_cyr,chechen_confirmed/social_media,4097,2710,0.66145960
+GlotLID v4 small,lower_cyr,chechen_confirmed/3-5,6239,4223,0.67687129
+GlotLID v4 small,lower_cyr,chechen_confirmed/social_media/3-5,2109,1168,0.55381697
+GlotLID v4 small,lower_cyr,chechen_confirmed/literature/3-5,2349,1706,0.72626650
+GlotLID v4 small,lower_cyr,chechen_confirmed/6-10,7812,6871,0.87954429
+GlotLID v4 small,lower_cyr,chechen_confirmed/social_media/6-10,1151,851,0.73935708
+GlotLID v4 small,lower_cyr,chechen_confirmed/literature/6-10,3977,3513,0.88332914
+GlotLID v4 small,lower_cyr,chechen_confirmed/11-20,7782,7506,0.96453354
+GlotLID v4 small,lower_cyr,chechen_confirmed/social_media/11-20,559,459,0.82110912
+GlotLID v4 small,lower_cyr,chechen_confirmed/literature/11-20,3307,3198,0.96703961
+GlotLID v4 small,lower_cyr,chechen_confirmed/21+,8740,8685,0.99370709
+GlotLID v4 small,lower_cyr,chechen_confirmed/social_media/21+,243,216,0.88888889
+GlotLID v4 small,lower_cyr,chechen_confirmed/literature/21+,2866,2847,0.99337055
+GlotLID v4 small,lower_cyr,chechen_confirmed/with_pal,20793,19139,0.92045400
+GlotLID v4 small,lower_cyr,ingush/educational,208,2,0.00961538
+GlotLID v4 small,lower_cyr,ingush/literature,3969,326,0.08213656
+GlotLID v4 small,lower_cyr,ingush/news,2495,22,0.00881764
+GlotLID v4 small,lower_cyr,ingush/religious,752,81,0.10771277
+GlotLID v4 small,lower_cyr,ingush/social_media,3430,462,0.13469388
+GlotLID v4 small,lower_cyr,ingush/3-5,2891,396,0.13697682
+GlotLID v4 small,lower_cyr,ingush/social_media/3-5,1617,260,0.16079159
+GlotLID v4 small,lower_cyr,ingush/literature/3-5,803,107,0.13325031
+GlotLID v4 small,lower_cyr,ingush/6-10,3409,351,0.10296275
+GlotLID v4 small,lower_cyr,ingush/social_media/6-10,1052,163,0.15494297
+GlotLID v4 small,lower_cyr,ingush/literature/6-10,1247,145,0.11627907
+GlotLID v4 small,lower_cyr,ingush/11-20,2762,117,0.04236061
+GlotLID v4 small,lower_cyr,ingush/social_media/11-20,315,26,0.08253968
+GlotLID v4 small,lower_cyr,ingush/literature/11-20,1271,63,0.04956727
+GlotLID v4 small,lower_cyr,ingush/21+,1697,23,0.01355333
+GlotLID v4 small,lower_cyr,ingush/social_media/21+,351,7,0.01994302
+GlotLID v4 small,lower_cyr,ingush/literature/21+,648,11,0.01697531
+GlotLID v4 small,lower_cyr,ingush/with_pal,7599,398,0.05237531
+GlotLID v4 small,lower_cyr,ce/no_pal_no_digraph,1773,806,0.45459673
+GlotLID v4 small,lower_cyr,ce/natural_caps,359,299,0.83286908
+GlotLID v4 small,lower_cyr,ce/ocr,9607,8635,0.89882377
+GlotLID v4 small,lower_pal,caucasian,35851,49,0.00136677
+GlotLID v4 small,lower_pal,chechen_confirmed,30608,28110,0.91838735
+GlotLID v4 small,lower_pal,chechen_latin,1187,0,0.00000000
+GlotLID v4 small,lower_pal,garbage,1001,0,0.00000000
+GlotLID v4 small,lower_pal,ingush,10854,916,0.08439285
+GlotLID v4 small,lower_pal,multilingual,5000,0,0.00000000
+GlotLID v4 small,lower_pal,noisy_negatives,1300,0,0.00000000
+GlotLID v4 small,lower_pal,russian,10000,0,0.00000000
+GlotLID v4 small,lower_pal,russian_with_chechen,1405,14,0.00996441
+GlotLID v4 small,lower_pal,chechen_confirmed/educational,7049,6687,0.94864520
+GlotLID v4 small,lower_pal,chechen_confirmed/literature,12499,11732,0.93863509
+GlotLID v4 small,lower_pal,chechen_confirmed/news,4464,4450,0.99686380
+GlotLID v4 small,lower_pal,chechen_confirmed/religious,2499,2418,0.96758703
+GlotLID v4 small,lower_pal,chechen_confirmed/social_media,4097,2823,0.68904076
+GlotLID v4 small,lower_pal,chechen_confirmed/3-5,6239,4575,0.73329059
+GlotLID v4 small,lower_pal,chechen_confirmed/social_media/3-5,2109,1214,0.57562826
+GlotLID v4 small,lower_pal,chechen_confirmed/literature/3-5,2349,1887,0.80332056
+GlotLID v4 small,lower_pal,chechen_confirmed/6-10,7812,7181,0.91922683
+GlotLID v4 small,lower_pal,chechen_confirmed/social_media/6-10,1151,885,0.76889661
+GlotLID v4 small,lower_pal,chechen_confirmed/literature/6-10,3977,3728,0.93738999
+GlotLID v4 small,lower_pal,chechen_confirmed/11-20,7782,7632,0.98072475
+GlotLID v4 small,lower_pal,chechen_confirmed/social_media/11-20,559,483,0.86404293
+GlotLID v4 small,lower_pal,chechen_confirmed/literature/11-20,3307,3259,0.98548533
+GlotLID v4 small,lower_pal,chechen_confirmed/21+,8740,8705,0.99599542
+GlotLID v4 small,lower_pal,chechen_confirmed/social_media/21+,243,224,0.92181070
+GlotLID v4 small,lower_pal,chechen_confirmed/literature/21+,2866,2858,0.99720865
+GlotLID v4 small,lower_pal,chechen_confirmed/with_pal,20793,19948,0.95936132
+GlotLID v4 small,lower_pal,ingush/educational,208,2,0.00961538
+GlotLID v4 small,lower_pal,ingush/literature,3969,321,0.08087680
+GlotLID v4 small,lower_pal,ingush/news,2495,22,0.00881764
+GlotLID v4 small,lower_pal,ingush/religious,752,81,0.10771277
+GlotLID v4 small,lower_pal,ingush/social_media,3430,490,0.14285714
+GlotLID v4 small,lower_pal,ingush/3-5,2891,417,0.14424075
+GlotLID v4 small,lower_pal,ingush/social_media/3-5,1617,283,0.17501546
+GlotLID v4 small,lower_pal,ingush/literature/3-5,803,105,0.13075965
+GlotLID v4 small,lower_pal,ingush/6-10,3409,357,0.10472279
+GlotLID v4 small,lower_pal,ingush/social_media/6-10,1052,170,0.16159696
+GlotLID v4 small,lower_pal,ingush/literature/6-10,1247,144,0.11547715
+GlotLID v4 small,lower_pal,ingush/11-20,2762,114,0.04127444
+GlotLID v4 small,lower_pal,ingush/social_media/11-20,315,25,0.07936508
+GlotLID v4 small,lower_pal,ingush/literature/11-20,1271,61,0.04799371
+GlotLID v4 small,lower_pal,ingush/21+,1697,21,0.01237478
+GlotLID v4 small,lower_pal,ingush/social_media/21+,351,5,0.01424501
+GlotLID v4 small,lower_pal,ingush/literature/21+,648,11,0.01697531
+GlotLID v4 small,lower_pal,ingush/with_pal,7599,421,0.05540203
+GlotLID v4 small,lower_pal,ce/no_pal_no_digraph,1773,806,0.45459673
+GlotLID v4 small,lower_pal,ce/natural_caps,359,315,0.87743733
+GlotLID v4 small,lower_pal,ce/ocr,9607,9035,0.94046008
+fastText 176 BIN,raw,caucasian,35851,3456,0.09639898
+fastText 176 BIN,raw,chechen_confirmed,30608,25245,0.82478437
+fastText 176 BIN,raw,chechen_latin,1187,0,0.00000000
+fastText 176 BIN,raw,garbage,1001,0,0.00000000
+fastText 176 BIN,raw,ingush,10854,7408,0.68251336
+fastText 176 BIN,raw,multilingual,5000,0,0.00000000
+fastText 176 BIN,raw,noisy_negatives,1300,0,0.00000000
+fastText 176 BIN,raw,russian,10000,0,0.00000000
+fastText 176 BIN,raw,russian_with_chechen,1405,18,0.01281139
+fastText 176 BIN,raw,chechen_confirmed/educational,7049,5908,0.83813307
+fastText 176 BIN,raw,chechen_confirmed/literature,12499,10397,0.83182655
+fastText 176 BIN,raw,chechen_confirmed/news,4464,4337,0.97155018
+fastText 176 BIN,raw,chechen_confirmed/religious,2499,2166,0.86674670
+fastText 176 BIN,raw,chechen_confirmed/social_media,4097,2437,0.59482548
+fastText 176 BIN,raw,chechen_confirmed/3-5,6239,3371,0.54031095
+fastText 176 BIN,raw,chechen_confirmed/social_media/3-5,2109,973,0.46135609
+fastText 176 BIN,raw,chechen_confirmed/literature/3-5,2349,1368,0.58237548
+fastText 176 BIN,raw,chechen_confirmed/6-10,7812,6123,0.78379416
+fastText 176 BIN,raw,chechen_confirmed/social_media/6-10,1151,776,0.67419635
+fastText 176 BIN,raw,chechen_confirmed/literature/6-10,3977,3149,0.79180287
+fastText 176 BIN,raw,chechen_confirmed/11-20,7782,7193,0.92431252
+fastText 176 BIN,raw,chechen_confirmed/social_media/11-20,559,453,0.81037567
+fastText 176 BIN,raw,chechen_confirmed/literature/11-20,3307,3057,0.92440278
+fastText 176 BIN,raw,chechen_confirmed/21+,8740,8540,0.97711670
+fastText 176 BIN,raw,chechen_confirmed/social_media/21+,243,217,0.89300412
+fastText 176 BIN,raw,chechen_confirmed/literature/21+,2866,2823,0.98499651
+fastText 176 BIN,raw,chechen_confirmed/with_pal,20793,18782,0.90328476
+fastText 176 BIN,raw,ingush/educational,208,159,0.76442308
+fastText 176 BIN,raw,ingush/literature,3969,3103,0.78180902
+fastText 176 BIN,raw,ingush/news,2495,1942,0.77835671
+fastText 176 BIN,raw,ingush/religious,752,598,0.79521277
+fastText 176 BIN,raw,ingush/social_media,3430,1606,0.46822157
+fastText 176 BIN,raw,ingush/3-5,2891,1201,0.41542719
+fastText 176 BIN,raw,ingush/social_media/3-5,1617,569,0.35188621
+fastText 176 BIN,raw,ingush/literature/3-5,803,398,0.49564134
+fastText 176 BIN,raw,ingush/6-10,3409,2299,0.67439132
+fastText 176 BIN,raw,ingush/social_media/6-10,1052,570,0.54182510
+fastText 176 BIN,raw,ingush/literature/6-10,1247,904,0.72493986
+fastText 176 BIN,raw,ingush/11-20,2762,2404,0.87038378
+fastText 176 BIN,raw,ingush/social_media/11-20,315,213,0.67619048
+fastText 176 BIN,raw,ingush/literature/11-20,1271,1164,0.91581432
+fastText 176 BIN,raw,ingush/21+,1697,1482,0.87330583
+fastText 176 BIN,raw,ingush/social_media/21+,351,232,0.66096866
+fastText 176 BIN,raw,ingush/literature/21+,648,637,0.98302469
+fastText 176 BIN,raw,ingush/with_pal,7599,6050,0.79615739
+fastText 176 BIN,raw,ce/no_pal_no_digraph,1773,158,0.08911450
+fastText 176 BIN,raw,ce/natural_caps,359,0,0.00000000
+fastText 176 BIN,raw,ce/ocr,9607,7993,0.83199750
+fastText 176 BIN,lower_cyr,caucasian,35851,2691,0.07506067
+fastText 176 BIN,lower_cyr,chechen_confirmed,30608,25750,0.84128332
+fastText 176 BIN,lower_cyr,chechen_latin,1187,0,0.00000000
+fastText 176 BIN,lower_cyr,garbage,1001,0,0.00000000
+fastText 176 BIN,lower_cyr,ingush,10854,7572,0.69762300
+fastText 176 BIN,lower_cyr,multilingual,5000,0,0.00000000
+fastText 176 BIN,lower_cyr,noisy_negatives,1300,1,0.00076923
+fastText 176 BIN,lower_cyr,russian,10000,0,0.00000000
+fastText 176 BIN,lower_cyr,russian_with_chechen,1405,20,0.01423488
+fastText 176 BIN,lower_cyr,chechen_confirmed/educational,7049,6191,0.87828061
+fastText 176 BIN,lower_cyr,chechen_confirmed/literature,12499,10491,0.83934715
+fastText 176 BIN,lower_cyr,chechen_confirmed/news,4464,4363,0.97737455
+fastText 176 BIN,lower_cyr,chechen_confirmed/religious,2499,2196,0.87875150
+fastText 176 BIN,lower_cyr,chechen_confirmed/social_media,4097,2509,0.61239932
+fastText 176 BIN,lower_cyr,chechen_confirmed/3-5,6239,3535,0.56659721
+fastText 176 BIN,lower_cyr,chechen_confirmed/social_media/3-5,2109,993,0.47083926
+fastText 176 BIN,lower_cyr,chechen_confirmed/literature/3-5,2349,1393,0.59301831
+fastText 176 BIN,lower_cyr,chechen_confirmed/6-10,7812,6275,0.80325141
+fastText 176 BIN,lower_cyr,chechen_confirmed/social_media/6-10,1151,810,0.70373588
+fastText 176 BIN,lower_cyr,chechen_confirmed/literature/6-10,3977,3204,0.80563239
+fastText 176 BIN,lower_cyr,chechen_confirmed/11-20,7782,7298,0.93780519
+fastText 176 BIN,lower_cyr,chechen_confirmed/social_media/11-20,559,464,0.83005367
+fastText 176 BIN,lower_cyr,chechen_confirmed/literature/11-20,3307,3075,0.92984578
+fastText 176 BIN,lower_cyr,chechen_confirmed/21+,8740,8624,0.98672769
+fastText 176 BIN,lower_cyr,chechen_confirmed/social_media/21+,243,224,0.92181070
+fastText 176 BIN,lower_cyr,chechen_confirmed/literature/21+,2866,2819,0.98360084
+fastText 176 BIN,lower_cyr,chechen_confirmed/with_pal,20793,19080,0.91761651
+fastText 176 BIN,lower_cyr,ingush/educational,208,159,0.76442308
+fastText 176 BIN,lower_cyr,ingush/literature,3969,3127,0.78785588
+fastText 176 BIN,lower_cyr,ingush/news,2495,1988,0.79679359
+fastText 176 BIN,lower_cyr,ingush/religious,752,615,0.81781915
+fastText 176 BIN,lower_cyr,ingush/social_media,3430,1683,0.49067055
+fastText 176 BIN,lower_cyr,ingush/3-5,2891,1258,0.43514355
+fastText 176 BIN,lower_cyr,ingush/social_media/3-5,1617,601,0.37167594
+fastText 176 BIN,lower_cyr,ingush/literature/3-5,803,407,0.50684932
+fastText 176 BIN,lower_cyr,ingush/6-10,3409,2337,0.68553828
+fastText 176 BIN,lower_cyr,ingush/social_media/6-10,1052,582,0.55323194
+fastText 176 BIN,lower_cyr,ingush/literature/6-10,1247,919,0.73696872
+fastText 176 BIN,lower_cyr,ingush/11-20,2762,2432,0.88052136
+fastText 176 BIN,lower_cyr,ingush/social_media/11-20,315,223,0.70793651
+fastText 176 BIN,lower_cyr,ingush/literature/11-20,1271,1164,0.91581432
+fastText 176 BIN,lower_cyr,ingush/21+,1697,1518,0.89451974
+fastText 176 BIN,lower_cyr,ingush/social_media/21+,351,250,0.71225071
+fastText 176 BIN,lower_cyr,ingush/literature/21+,648,637,0.98302469
+fastText 176 BIN,lower_cyr,ingush/with_pal,7599,6142,0.80826425
+fastText 176 BIN,lower_cyr,ce/no_pal_no_digraph,1773,180,0.10152284
+fastText 176 BIN,lower_cyr,ce/natural_caps,359,275,0.76601671
+fastText 176 BIN,lower_cyr,ce/ocr,9607,8063,0.83928386
+fastText 176 BIN,lower_pal,caucasian,35851,3327,0.09280076
+fastText 176 BIN,lower_pal,chechen_confirmed,30608,26192,0.85572399
+fastText 176 BIN,lower_pal,chechen_latin,1187,0,0.00000000
+fastText 176 BIN,lower_pal,garbage,1001,0,0.00000000
+fastText 176 BIN,lower_pal,ingush,10854,7729,0.71208771
+fastText 176 BIN,lower_pal,multilingual,5000,0,0.00000000
+fastText 176 BIN,lower_pal,noisy_negatives,1300,1,0.00076923
+fastText 176 BIN,lower_pal,russian,10000,0,0.00000000
+fastText 176 BIN,lower_pal,russian_with_chechen,1405,26,0.01850534
+fastText 176 BIN,lower_pal,chechen_confirmed/educational,7049,6330,0.89799972
+fastText 176 BIN,lower_pal,chechen_confirmed/literature,12499,10695,0.85566845
+fastText 176 BIN,lower_pal,chechen_confirmed/news,4464,4390,0.98342294
+fastText 176 BIN,lower_pal,chechen_confirmed/religious,2499,2213,0.88555422
+fastText 176 BIN,lower_pal,chechen_confirmed/social_media,4097,2564,0.62582377
+fastText 176 BIN,lower_pal,chechen_confirmed/3-5,6239,3707,0.59416573
+fastText 176 BIN,lower_pal,chechen_confirmed/social_media/3-5,2109,1028,0.48743480
+fastText 176 BIN,lower_pal,chechen_confirmed/literature/3-5,2349,1471,0.62622393
+fastText 176 BIN,lower_pal,chechen_confirmed/6-10,7812,6437,0.82398874
+fastText 176 BIN,lower_pal,chechen_confirmed/social_media/6-10,1151,821,0.71329279
+fastText 176 BIN,lower_pal,chechen_confirmed/literature/6-10,3977,3280,0.82474227
+fastText 176 BIN,lower_pal,chechen_confirmed/11-20,7782,7373,0.94744282
+fastText 176 BIN,lower_pal,chechen_confirmed/social_media/11-20,559,470,0.84078712
+fastText 176 BIN,lower_pal,chechen_confirmed/literature/11-20,3307,3112,0.94103417
+fastText 176 BIN,lower_pal,chechen_confirmed/21+,8740,8655,0.99027460
+fastText 176 BIN,lower_pal,chechen_confirmed/social_media/21+,243,225,0.92592593
+fastText 176 BIN,lower_pal,chechen_confirmed/literature/21+,2866,2832,0.98813678
+fastText 176 BIN,lower_pal,chechen_confirmed/with_pal,20793,19522,0.93887366
+fastText 176 BIN,lower_pal,ingush/educational,208,159,0.76442308
+fastText 176 BIN,lower_pal,ingush/literature,3969,3130,0.78861174
+fastText 176 BIN,lower_pal,ingush/news,2495,1989,0.79719439
+fastText 176 BIN,lower_pal,ingush/religious,752,615,0.81781915
+fastText 176 BIN,lower_pal,ingush/social_media,3430,1836,0.53527697
+fastText 176 BIN,lower_pal,ingush/3-5,2891,1320,0.45658942
+fastText 176 BIN,lower_pal,ingush/social_media/3-5,1617,662,0.40940012
+fastText 176 BIN,lower_pal,ingush/literature/3-5,803,408,0.50809465
+fastText 176 BIN,lower_pal,ingush/6-10,3409,2375,0.69668524
+fastText 176 BIN,lower_pal,ingush/social_media/6-10,1052,619,0.58840304
+fastText 176 BIN,lower_pal,ingush/literature/6-10,1247,919,0.73696872
+fastText 176 BIN,lower_pal,ingush/11-20,2762,2456,0.88921072
+fastText 176 BIN,lower_pal,ingush/social_media/11-20,315,245,0.77777778
+fastText 176 BIN,lower_pal,ingush/literature/11-20,1271,1166,0.91738788
+fastText 176 BIN,lower_pal,ingush/21+,1697,1543,0.90925162
+fastText 176 BIN,lower_pal,ingush/social_media/21+,351,275,0.78347578
+fastText 176 BIN,lower_pal,ingush/literature/21+,648,637,0.98302469
+fastText 176 BIN,lower_pal,ingush/with_pal,7599,6299,0.82892486
+fastText 176 BIN,lower_pal,ce/no_pal_no_digraph,1773,180,0.10152284
+fastText 176 BIN,lower_pal,ce/natural_caps,359,305,0.84958217
+fastText 176 BIN,lower_pal,ce/ocr,9607,8178,0.85125429
+NLLB 218e,raw,caucasian,35851,11049,0.30819224
+NLLB 218e,raw,chechen_confirmed,30608,29132,0.95177731
+NLLB 218e,raw,chechen_latin,1187,0,0.00000000
+NLLB 218e,raw,garbage,1001,26,0.02597403
+NLLB 218e,raw,ingush,10854,9667,0.89063940
+NLLB 218e,raw,multilingual,5000,0,0.00000000
+NLLB 218e,raw,noisy_negatives,1300,2,0.00153846
+NLLB 218e,raw,russian,10000,0,0.00000000
+NLLB 218e,raw,russian_with_chechen,1405,90,0.06405694
+NLLB 218e,raw,chechen_confirmed/educational,7049,6705,0.95119875
+NLLB 218e,raw,chechen_confirmed/literature,12499,12124,0.96999760
+NLLB 218e,raw,chechen_confirmed/news,4464,4452,0.99731183
+NLLB 218e,raw,chechen_confirmed/religious,2499,2456,0.98279312
+NLLB 218e,raw,chechen_confirmed/social_media,4097,3395,0.82865511
+NLLB 218e,raw,chechen_confirmed/3-5,6239,5201,0.83362718
+NLLB 218e,raw,chechen_confirmed/social_media/3-5,2109,1569,0.74395448
+NLLB 218e,raw,chechen_confirmed/literature/3-5,2349,2103,0.89527458
+NLLB 218e,raw,chechen_confirmed/6-10,7812,7498,0.95980543
+NLLB 218e,raw,chechen_confirmed/social_media/6-10,1151,1014,0.88097307
+NLLB 218e,raw,chechen_confirmed/literature/6-10,3977,3871,0.97334674
+NLLB 218e,raw,chechen_confirmed/11-20,7782,7697,0.98907736
+NLLB 218e,raw,chechen_confirmed/social_media/11-20,559,544,0.97316637
+NLLB 218e,raw,chechen_confirmed/literature/11-20,3307,3287,0.99395222
+NLLB 218e,raw,chechen_confirmed/21+,8740,8708,0.99633867
+NLLB 218e,raw,chechen_confirmed/social_media/21+,243,240,0.98765432
+NLLB 218e,raw,chechen_confirmed/literature/21+,2866,2863,0.99895324
+NLLB 218e,raw,chechen_confirmed/with_pal,20793,20249,0.97383735
+NLLB 218e,raw,ingush/educational,208,198,0.95192308
+NLLB 218e,raw,ingush/literature,3969,3717,0.93650794
+NLLB 218e,raw,ingush/news,2495,2402,0.96272545
+NLLB 218e,raw,ingush/religious,752,717,0.95345745
+NLLB 218e,raw,ingush/social_media,3430,2633,0.76763848
+NLLB 218e,raw,ingush/3-5,2891,2153,0.74472501
+NLLB 218e,raw,ingush/social_media/3-5,1617,1121,0.69325912
+NLLB 218e,raw,ingush/literature/3-5,803,631,0.78580324
+NLLB 218e,raw,ingush/6-10,3409,3120,0.91522441
+NLLB 218e,raw,ingush/social_media/6-10,1052,880,0.83650190
+NLLB 218e,raw,ingush/literature/6-10,1247,1176,0.94306335
+NLLB 218e,raw,ingush/11-20,2762,2709,0.98081101
+NLLB 218e,raw,ingush/social_media/11-20,315,281,0.89206349
+NLLB 218e,raw,ingush/literature/11-20,1271,1262,0.99291896
+NLLB 218e,raw,ingush/21+,1697,1634,0.96287566
+NLLB 218e,raw,ingush/social_media/21+,351,300,0.85470085
+NLLB 218e,raw,ingush/literature/21+,648,648,1.00000000
+NLLB 218e,raw,ingush/with_pal,7599,7163,0.94262403
+NLLB 218e,raw,ce/no_pal_no_digraph,1773,1035,0.58375635
+NLLB 218e,raw,ce/natural_caps,359,123,0.34261838
+NLLB 218e,raw,ce/ocr,9607,9284,0.96637868
+NLLB 218e,lower_cyr,caucasian,35851,10827,0.30199994
+NLLB 218e,lower_cyr,chechen_confirmed,30608,29370,0.95955306
+NLLB 218e,lower_cyr,chechen_latin,1187,0,0.00000000
+NLLB 218e,lower_cyr,garbage,1001,26,0.02597403
+NLLB 218e,lower_cyr,ingush,10854,9730,0.89644371
+NLLB 218e,lower_cyr,multilingual,5000,0,0.00000000
+NLLB 218e,lower_cyr,noisy_negatives,1300,0,0.00000000
+NLLB 218e,lower_cyr,russian,10000,0,0.00000000
+NLLB 218e,lower_cyr,russian_with_chechen,1405,84,0.05978648
+NLLB 218e,lower_cyr,chechen_confirmed/educational,7049,6891,0.97758547
+NLLB 218e,lower_cyr,chechen_confirmed/literature,12499,12131,0.97055764
+NLLB 218e,lower_cyr,chechen_confirmed/news,4464,4455,0.99798387
+NLLB 218e,lower_cyr,chechen_confirmed/religious,2499,2454,0.98199280
+NLLB 218e,lower_cyr,chechen_confirmed/social_media,4097,3439,0.83939468
+NLLB 218e,lower_cyr,chechen_confirmed/3-5,6239,5339,0.85574611
+NLLB 218e,lower_cyr,chechen_confirmed/social_media/3-5,2109,1593,0.75533428
+NLLB 218e,lower_cyr,chechen_confirmed/literature/3-5,2349,2107,0.89697744
+NLLB 218e,lower_cyr,chechen_confirmed/6-10,7812,7537,0.96479775
+NLLB 218e,lower_cyr,chechen_confirmed/social_media/6-10,1151,1029,0.89400521
+NLLB 218e,lower_cyr,chechen_confirmed/literature/6-10,3977,3870,0.97309530
+NLLB 218e,lower_cyr,chechen_confirmed/11-20,7782,7736,0.99408892
+NLLB 218e,lower_cyr,chechen_confirmed/social_media/11-20,559,549,0.98211091
+NLLB 218e,lower_cyr,chechen_confirmed/literature/11-20,3307,3291,0.99516178
+NLLB 218e,lower_cyr,chechen_confirmed/21+,8740,8731,0.99897025
+NLLB 218e,lower_cyr,chechen_confirmed/social_media/21+,243,241,0.99176955
+NLLB 218e,lower_cyr,chechen_confirmed/literature/21+,2866,2863,0.99895324
+NLLB 218e,lower_cyr,chechen_confirmed/with_pal,20793,20398,0.98100322
+NLLB 218e,lower_cyr,ingush/educational,208,198,0.95192308
+NLLB 218e,lower_cyr,ingush/literature,3969,3735,0.94104308
+NLLB 218e,lower_cyr,ingush/news,2495,2400,0.96192385
+NLLB 218e,lower_cyr,ingush/religious,752,722,0.96010638
+NLLB 218e,lower_cyr,ingush/social_media,3430,2675,0.77988338
+NLLB 218e,lower_cyr,ingush/3-5,2891,2188,0.75683155
+NLLB 218e,lower_cyr,ingush/social_media/3-5,1617,1140,0.70500928
+NLLB 218e,lower_cyr,ingush/literature/3-5,803,647,0.80572852
+NLLB 218e,lower_cyr,ingush/6-10,3409,3129,0.91786448
+NLLB 218e,lower_cyr,ingush/social_media/6-10,1052,885,0.84125475
+NLLB 218e,lower_cyr,ingush/literature/6-10,1247,1177,0.94386528
+NLLB 218e,lower_cyr,ingush/11-20,2762,2711,0.98153512
+NLLB 218e,lower_cyr,ingush/social_media/11-20,315,283,0.89841270
+NLLB 218e,lower_cyr,ingush/literature/11-20,1271,1263,0.99370574
+NLLB 218e,lower_cyr,ingush/21+,1697,1645,0.96935769
+NLLB 218e,lower_cyr,ingush/social_media/21+,351,310,0.88319088
+NLLB 218e,lower_cyr,ingush/literature/21+,648,648,1.00000000
+NLLB 218e,lower_cyr,ingush/with_pal,7599,7182,0.94512436
+NLLB 218e,lower_cyr,ce/no_pal_no_digraph,1773,1025,0.57811619
+NLLB 218e,lower_cyr,ce/natural_caps,359,344,0.95821727
+NLLB 218e,lower_cyr,ce/ocr,9607,9297,0.96773186
+NLLB 218e,lower_pal,caucasian,35851,13600,0.37934786
+NLLB 218e,lower_pal,chechen_confirmed,30608,29708,0.97059592
+NLLB 218e,lower_pal,chechen_latin,1187,0,0.00000000
+NLLB 218e,lower_pal,garbage,1001,26,0.02597403
+NLLB 218e,lower_pal,ingush,10854,9980,0.91947669
+NLLB 218e,lower_pal,multilingual,5000,1,0.00020000
+NLLB 218e,lower_pal,noisy_negatives,1300,0,0.00000000
+NLLB 218e,lower_pal,russian,10000,0,0.00000000
+NLLB 218e,lower_pal,russian_with_chechen,1405,106,0.07544484
+NLLB 218e,lower_pal,chechen_confirmed/educational,7049,6967,0.98836714
+NLLB 218e,lower_pal,chechen_confirmed/literature,12499,12284,0.98279862
+NLLB 218e,lower_pal,chechen_confirmed/news,4464,4457,0.99843190
+NLLB 218e,lower_pal,chechen_confirmed/religious,2499,2468,0.98759504
+NLLB 218e,lower_pal,chechen_confirmed/social_media,4097,3532,0.86209422
+NLLB 218e,lower_pal,chechen_confirmed/3-5,6239,5562,0.89148902
+NLLB 218e,lower_pal,chechen_confirmed/social_media/3-5,2109,1655,0.78473210
+NLLB 218e,lower_pal,chechen_confirmed/literature/3-5,2349,2204,0.93827160
+NLLB 218e,lower_pal,chechen_confirmed/6-10,7812,7624,0.97593446
+NLLB 218e,lower_pal,chechen_confirmed/social_media/6-10,1151,1051,0.91311903
+NLLB 218e,lower_pal,chechen_confirmed/literature/6-10,3977,3918,0.98516470
+NLLB 218e,lower_pal,chechen_confirmed/11-20,7782,7759,0.99704446
+NLLB 218e,lower_pal,chechen_confirmed/social_media/11-20,559,555,0.99284436
+NLLB 218e,lower_pal,chechen_confirmed/literature/11-20,3307,3298,0.99727850
+NLLB 218e,lower_pal,chechen_confirmed/21+,8740,8733,0.99919908
+NLLB 218e,lower_pal,chechen_confirmed/social_media/21+,243,241,0.99176955
+NLLB 218e,lower_pal,chechen_confirmed/literature/21+,2866,2864,0.99930216
+NLLB 218e,lower_pal,chechen_confirmed/with_pal,20793,20736,0.99725869
+NLLB 218e,lower_pal,ingush/educational,208,198,0.95192308
+NLLB 218e,lower_pal,ingush/literature,3969,3735,0.94104308
+NLLB 218e,lower_pal,ingush/news,2495,2401,0.96232465
+NLLB 218e,lower_pal,ingush/religious,752,722,0.96010638
+NLLB 218e,lower_pal,ingush/social_media,3430,2924,0.85247813
+NLLB 218e,lower_pal,ingush/3-5,2891,2309,0.79868558
+NLLB 218e,lower_pal,ingush/social_media/3-5,1617,1261,0.77983921
+NLLB 218e,lower_pal,ingush/literature/3-5,803,647,0.80572852
+NLLB 218e,lower_pal,ingush/6-10,3409,3196,0.93751833
+NLLB 218e,lower_pal,ingush/social_media/6-10,1052,951,0.90399240
+NLLB 218e,lower_pal,ingush/literature/6-10,1247,1177,0.94386528
+NLLB 218e,lower_pal,ingush/11-20,2762,2727,0.98732802
+NLLB 218e,lower_pal,ingush/social_media/11-20,315,299,0.94920635
+NLLB 218e,lower_pal,ingush/literature/11-20,1271,1263,0.99370574
+NLLB 218e,lower_pal,ingush/21+,1697,1681,0.99057160
+NLLB 218e,lower_pal,ingush/social_media/21+,351,346,0.98575499
+NLLB 218e,lower_pal,ingush/literature/21+,648,648,1.00000000
+NLLB 218e,lower_pal,ingush/with_pal,7599,7432,0.97802342
+NLLB 218e,lower_pal,ce/no_pal_no_digraph,1773,1025,0.57811619
+NLLB 218e,lower_pal,ce/natural_caps,359,351,0.97771588
+NLLB 218e,lower_pal,ce/ocr,9607,9424,0.98095139
+fastText 176 FTZ,raw,caucasian,35851,1755,0.04895261
+fastText 176 FTZ,raw,chechen_confirmed,30608,19356,0.63238369
+fastText 176 FTZ,raw,chechen_latin,1187,0,0.00000000
+fastText 176 FTZ,raw,garbage,1001,0,0.00000000
+fastText 176 FTZ,raw,ingush,10854,5136,0.47318961
+fastText 176 FTZ,raw,multilingual,5000,0,0.00000000
+fastText 176 FTZ,raw,noisy_negatives,1300,0,0.00000000
+fastText 176 FTZ,raw,russian,10000,0,0.00000000
+fastText 176 FTZ,raw,russian_with_chechen,1405,6,0.00427046
+fastText 176 FTZ,raw,chechen_confirmed/educational,7049,4601,0.65271670
+fastText 176 FTZ,raw,chechen_confirmed/literature,12499,7861,0.62893031
+fastText 176 FTZ,raw,chechen_confirmed/news,4464,3630,0.81317204
+fastText 176 FTZ,raw,chechen_confirmed/religious,2499,1616,0.64665866
+fastText 176 FTZ,raw,chechen_confirmed/social_media,4097,1648,0.40224555
+fastText 176 FTZ,raw,chechen_confirmed/3-5,6239,2243,0.35951274
+fastText 176 FTZ,raw,chechen_confirmed/social_media/3-5,2109,645,0.30583215
+fastText 176 FTZ,raw,chechen_confirmed/literature/3-5,2349,916,0.38995317
+fastText 176 FTZ,raw,chechen_confirmed/6-10,7812,4291,0.54928315
+fastText 176 FTZ,raw,chechen_confirmed/social_media/6-10,1151,539,0.46828844
+fastText 176 FTZ,raw,chechen_confirmed/literature/6-10,3977,2172,0.54614031
+fastText 176 FTZ,raw,chechen_confirmed/11-20,7782,5486,0.70496016
+fastText 176 FTZ,raw,chechen_confirmed/social_media/11-20,559,294,0.52593918
+fastText 176 FTZ,raw,chechen_confirmed/literature/11-20,3307,2311,0.69882068
+fastText 176 FTZ,raw,chechen_confirmed/21+,8740,7324,0.83798627
+fastText 176 FTZ,raw,chechen_confirmed/social_media/21+,243,158,0.65020576
+fastText 176 FTZ,raw,chechen_confirmed/literature/21+,2866,2462,0.85903699
+fastText 176 FTZ,raw,chechen_confirmed/with_pal,20793,14821,0.71278796
+fastText 176 FTZ,raw,ingush/educational,208,109,0.52403846
+fastText 176 FTZ,raw,ingush/literature,3969,2252,0.56739733
+fastText 176 FTZ,raw,ingush/news,2495,1405,0.56312625
+fastText 176 FTZ,raw,ingush/religious,752,455,0.60505319
+fastText 176 FTZ,raw,ingush/social_media,3430,915,0.26676385
+fastText 176 FTZ,raw,ingush/3-5,2891,763,0.26392252
+fastText 176 FTZ,raw,ingush/social_media/3-5,1617,333,0.20593692
+fastText 176 FTZ,raw,ingush/literature/3-5,803,282,0.35118306
+fastText 176 FTZ,raw,ingush/6-10,3409,1535,0.45027867
+fastText 176 FTZ,raw,ingush/social_media/6-10,1052,338,0.32129278
+fastText 176 FTZ,raw,ingush/literature/6-10,1247,594,0.47634322
+fastText 176 FTZ,raw,ingush/11-20,2762,1705,0.61730630
+fastText 176 FTZ,raw,ingush/social_media/11-20,315,107,0.33968254
+fastText 176 FTZ,raw,ingush/literature/11-20,1271,864,0.67977970
+fastText 176 FTZ,raw,ingush/21+,1697,1116,0.65763111
+fastText 176 FTZ,raw,ingush/social_media/21+,351,120,0.34188034
+fastText 176 FTZ,raw,ingush/literature/21+,648,512,0.79012346
+fastText 176 FTZ,raw,ingush/with_pal,7599,4299,0.56573233
+fastText 176 FTZ,raw,ce/no_pal_no_digraph,1773,11,0.00620417
+fastText 176 FTZ,raw,ce/natural_caps,359,0,0.00000000
+fastText 176 FTZ,raw,ce/ocr,9607,5853,0.60924326
+fastText 176 FTZ,lower_cyr,caucasian,35851,1360,0.03793479
+fastText 176 FTZ,lower_cyr,chechen_confirmed,30608,20144,0.65812859
+fastText 176 FTZ,lower_cyr,chechen_latin,1187,0,0.00000000
+fastText 176 FTZ,lower_cyr,garbage,1001,0,0.00000000
+fastText 176 FTZ,lower_cyr,ingush,10854,5334,0.49143173
+fastText 176 FTZ,lower_cyr,multilingual,5000,0,0.00000000
+fastText 176 FTZ,lower_cyr,noisy_negatives,1300,0,0.00000000
+fastText 176 FTZ,lower_cyr,russian,10000,0,0.00000000
+fastText 176 FTZ,lower_cyr,russian_with_chechen,1405,6,0.00427046
+fastText 176 FTZ,lower_cyr,chechen_confirmed/educational,7049,4882,0.69258051
+fastText 176 FTZ,lower_cyr,chechen_confirmed/literature,12499,8102,0.64821186
+fastText 176 FTZ,lower_cyr,chechen_confirmed/news,4464,3708,0.83064516
+fastText 176 FTZ,lower_cyr,chechen_confirmed/religious,2499,1708,0.68347339
+fastText 176 FTZ,lower_cyr,chechen_confirmed/social_media,4097,1744,0.42567732
+fastText 176 FTZ,lower_cyr,chechen_confirmed/3-5,6239,2397,0.38419619
+fastText 176 FTZ,lower_cyr,chechen_confirmed/social_media/3-5,2109,679,0.32195353
+fastText 176 FTZ,lower_cyr,chechen_confirmed/literature/3-5,2349,968,0.41209025
+fastText 176 FTZ,lower_cyr,chechen_confirmed/6-10,7812,4454,0.57014849
+fastText 176 FTZ,lower_cyr,chechen_confirmed/social_media/6-10,1151,567,0.49261512
+fastText 176 FTZ,lower_cyr,chechen_confirmed/literature/6-10,3977,2222,0.55871260
+fastText 176 FTZ,lower_cyr,chechen_confirmed/11-20,7782,5720,0.73502956
+fastText 176 FTZ,lower_cyr,chechen_confirmed/social_media/11-20,559,318,0.56887299
+fastText 176 FTZ,lower_cyr,chechen_confirmed/literature/11-20,3307,2397,0.72482613
+fastText 176 FTZ,lower_cyr,chechen_confirmed/21+,8740,7560,0.86498856
+fastText 176 FTZ,lower_cyr,chechen_confirmed/social_media/21+,243,167,0.68724280
+fastText 176 FTZ,lower_cyr,chechen_confirmed/literature/21+,2866,2515,0.87752966
+fastText 176 FTZ,lower_cyr,chechen_confirmed/with_pal,20793,15387,0.74000866
+fastText 176 FTZ,lower_cyr,ingush/educational,208,113,0.54326923
+fastText 176 FTZ,lower_cyr,ingush/literature,3969,2281,0.57470396
+fastText 176 FTZ,lower_cyr,ingush/news,2495,1478,0.59238477
+fastText 176 FTZ,lower_cyr,ingush/religious,752,479,0.63696809
+fastText 176 FTZ,lower_cyr,ingush/social_media,3430,983,0.28658892
+fastText 176 FTZ,lower_cyr,ingush/3-5,2891,804,0.27810446
+fastText 176 FTZ,lower_cyr,ingush/social_media/3-5,1617,357,0.22077922
+fastText 176 FTZ,lower_cyr,ingush/literature/3-5,803,279,0.34744707
+fastText 176 FTZ,lower_cyr,ingush/6-10,3409,1606,0.47110590
+fastText 176 FTZ,lower_cyr,ingush/social_media/6-10,1052,358,0.34030418
+fastText 176 FTZ,lower_cyr,ingush/literature/6-10,1247,616,0.49398557
+fastText 176 FTZ,lower_cyr,ingush/11-20,2762,1762,0.63794352
+fastText 176 FTZ,lower_cyr,ingush/social_media/11-20,315,123,0.39047619
+fastText 176 FTZ,lower_cyr,ingush/literature/11-20,1271,871,0.68528718
+fastText 176 FTZ,lower_cyr,ingush/21+,1697,1143,0.67354154
+fastText 176 FTZ,lower_cyr,ingush/social_media/21+,351,126,0.35897436
+fastText 176 FTZ,lower_cyr,ingush/literature/21+,648,515,0.79475309
+fastText 176 FTZ,lower_cyr,ingush/with_pal,7599,4442,0.58455060
+fastText 176 FTZ,lower_cyr,ce/no_pal_no_digraph,1773,12,0.00676819
+fastText 176 FTZ,lower_cyr,ce/natural_caps,359,204,0.56824513
+fastText 176 FTZ,lower_cyr,ce/ocr,9607,5990,0.62350370
+fastText 176 FTZ,lower_pal,caucasian,35851,1833,0.05112828
+fastText 176 FTZ,lower_pal,chechen_confirmed,30608,21448,0.70073183
+fastText 176 FTZ,lower_pal,chechen_latin,1187,0,0.00000000
+fastText 176 FTZ,lower_pal,garbage,1001,0,0.00000000
+fastText 176 FTZ,lower_pal,ingush,10854,5557,0.51197715
+fastText 176 FTZ,lower_pal,multilingual,5000,0,0.00000000
+fastText 176 FTZ,lower_pal,noisy_negatives,1300,0,0.00000000
+fastText 176 FTZ,lower_pal,russian,10000,0,0.00000000
+fastText 176 FTZ,lower_pal,russian_with_chechen,1405,8,0.00569395
+fastText 176 FTZ,lower_pal,chechen_confirmed/educational,7049,5239,0.74322599
+fastText 176 FTZ,lower_pal,chechen_confirmed/literature,12499,8697,0.69581567
+fastText 176 FTZ,lower_pal,chechen_confirmed/news,4464,3922,0.87858423
+fastText 176 FTZ,lower_pal,chechen_confirmed/religious,2499,1759,0.70388155
+fastText 176 FTZ,lower_pal,chechen_confirmed/social_media,4097,1831,0.44691237
+fastText 176 FTZ,lower_pal,chechen_confirmed/3-5,6239,2624,0.42058022
+fastText 176 FTZ,lower_pal,chechen_confirmed/social_media/3-5,2109,721,0.34186818
+fastText 176 FTZ,lower_pal,chechen_confirmed/literature/3-5,2349,1068,0.45466156
+fastText 176 FTZ,lower_pal,chechen_confirmed/6-10,7812,4821,0.61712750
+fastText 176 FTZ,lower_pal,chechen_confirmed/social_media/6-10,1151,591,0.51346655
+fastText 176 FTZ,lower_pal,chechen_confirmed/literature/6-10,3977,2445,0.61478501
+fastText 176 FTZ,lower_pal,chechen_confirmed/11-20,7782,6057,0.77833462
+fastText 176 FTZ,lower_pal,chechen_confirmed/social_media/11-20,559,333,0.59570662
+fastText 176 FTZ,lower_pal,chechen_confirmed/literature/11-20,3307,2560,0.77411551
+fastText 176 FTZ,lower_pal,chechen_confirmed/21+,8740,7932,0.90755149
+fastText 176 FTZ,lower_pal,chechen_confirmed/social_media/21+,243,172,0.70781893
+fastText 176 FTZ,lower_pal,chechen_confirmed/literature/21+,2866,2624,0.91556176
+fastText 176 FTZ,lower_pal,chechen_confirmed/with_pal,20793,16691,0.80272207
+fastText 176 FTZ,lower_pal,ingush/educational,208,113,0.54326923
+fastText 176 FTZ,lower_pal,ingush/literature,3969,2287,0.57621567
+fastText 176 FTZ,lower_pal,ingush/news,2495,1481,0.59358717
+fastText 176 FTZ,lower_pal,ingush/religious,752,479,0.63696809
+fastText 176 FTZ,lower_pal,ingush/social_media,3430,1197,0.34897959
+fastText 176 FTZ,lower_pal,ingush/3-5,2891,876,0.30300934
+fastText 176 FTZ,lower_pal,ingush/social_media/3-5,1617,428,0.26468769
+fastText 176 FTZ,lower_pal,ingush/literature/3-5,803,279,0.34744707
+fastText 176 FTZ,lower_pal,ingush/6-10,3409,1670,0.48987973
+fastText 176 FTZ,lower_pal,ingush/social_media/6-10,1052,420,0.39923954
+fastText 176 FTZ,lower_pal,ingush/literature/6-10,1247,618,0.49558941
+fastText 176 FTZ,lower_pal,ingush/11-20,2762,1797,0.65061550
+fastText 176 FTZ,lower_pal,ingush/social_media/11-20,315,153,0.48571429
+fastText 176 FTZ,lower_pal,ingush/literature/11-20,1271,875,0.68843430
+fastText 176 FTZ,lower_pal,ingush/21+,1697,1187,0.69946965
+fastText 176 FTZ,lower_pal,ingush/social_media/21+,351,169,0.48148148
+fastText 176 FTZ,lower_pal,ingush/literature/21+,648,515,0.79475309
+fastText 176 FTZ,lower_pal,ingush/with_pal,7599,4665,0.61389657
+fastText 176 FTZ,lower_pal,ce/no_pal_no_digraph,1773,12,0.00676819
+fastText 176 FTZ,lower_pal,ce/natural_caps,359,244,0.67966574
+fastText 176 FTZ,lower_pal,ce/ocr,9607,6376,0.66368273
